@@ -1,3 +1,4 @@
+# NO LONGER VALID. It is just for history perspective if CDP4-SDKTs was an Angular library
 # Initial setup
 Looking into different available soultions how to prepare cdp4-sdkts package for publishing on NPM and what kind of structure the project should have it was decided to use available tools from Angular, because it is the main target framework of this project.
 As of 02 September 2019 the current version of Angular is 8. There is a simplified way to build a library with Angular CLI from version 6.
